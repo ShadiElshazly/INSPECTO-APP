@@ -1,10 +1,14 @@
 {
-  "latest_app_code": 18,
-  "latest_app_version": "v2.2.2",
-  "app_release_notes": "Added Modbus-RS485 support.",
-  "apk_url": "https://github.com/ShadiElshazly/INSPECTO-APP/releases/latest/download/Inspecto.apk",
-  "latest_fw": 221,
-  "version_name": "v2.2.1",
-  "release_notes": "Added Modbus-RS485 support.",
-  "bin_url": "https://github.com/ShadiElshazly/INSPECTO-APP/raw/main/inspecto_fw.bin"
+    "latest_app_code":  20,
+    "latest_app_version":  "v3.0.0",
+    "app_release_notes":  "Unified X1 and X2 support, 24V range, Modbus, Ohmmeter, and thermal warnings",
+    "apk_url":  "https://github.com/ShadiElshazly/INSPECTO-APP/releases/latest/download/Inspecto.apk",
+    "latest_fw":  222,
+    "version_name":  "v2.2.2 (X1)",
+    "release_notes":  "Added Modbus-RS485 support.",
+    "bin_url":  "https://github.com/ShadiElshazly/INSPECTO-APP/raw/main/inspecto_fw.bin",
+    "latest_fw_x2":  300,
+    "version_name_x2":  "v3.0.0 (X2)",
+    "release_notes_x2":  "Inspecto X2 firmware.",
+    "bin_url_x2":  "https://github.com/ShadiElshazly/INSPECTO-APP/raw/main/inspecto_x2_fw.bin"
 }
