@@ -1,5 +1,5 @@
 {
-    "latest_app_code":  21,
+    "latest_app_code":  22,
     "latest_app_version":  "v3.1.0",
     "app_release_notes":  "Unified X1 and X2 support, 24V range, Modbus, Ohmmeter, and thermal warnings",
     "apk_url":  "https://github.com/ShadiElshazly/INSPECTO-APP/releases/latest/download/Inspecto.apk",
